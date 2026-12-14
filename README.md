@@ -3,13 +3,11 @@
 </div>
 
 
-# Hello! 🙋 I'm VICNZ
+# z3N0N3z
 
-## About Me
-👋 Hi! I'm `VICNZ` short for *Victor Adam Gonzales*, a proud **Ivatan** developer hailing from the picturesque northernmost point of the Philippines. My passion lies at the intersection of programming, graphic design, and digital art, where I've honed my skills to create immersive digital experiences.
+I love code like a deranged girlfriend: we fight, we make up, she occasionally shows compassion, and she drains 100% of my energy. Getting her to agree on a simple fix requires an entire chapter of documentation—and even when she’s convinced, she still throws me a half-contemptuous look like I just pushed an incompatible version. All the coffee and bloodshot eyes finally pay off... right up until she decides to crash out at 5:00 PM on a Friday, ruining my night out. Honestly? I live for the pure ecstasy of drowning in that toxic, "where the hell is this error coming from, it’s not even in the logs?!" kind of love.
 
-
-## 🤝 Connect With Me 😄
+## Call me, Baby
 <div style="display: flex; gap: 15px; align-items: center; justify-content: center">
 <a href="https://www.facebook.com/N30NZ0N3"><img align="left" src="https://raw.githubusercontent.com/vicnz/vicnz/main/images/facebook.svg" alt="icon | Facebook" width="48px" height="48px"/></a>
 <a href="https://m.me/N30NZ0N3"><img align="left" src="https://raw.githubusercontent.com/vicnz/vicnz/main/images/messenger.svg" alt="icon | Messenger" width="48px" height="48px"/></a>
